@@ -1,0 +1,439 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>اشتراک | ایلیامویکس</title>
+
+    <style>
+
+        /* تنظیمات عمومی */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0 0 80px;
+            font-family: Tahoma, sans-serif;
+            background-color: #090D18;
+            color: #F1F3F8;
+        }
+
+        /* هدر */
+
+        header {
+            background-color: #171F32;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #E50936;
+        }
+
+        /* منو */
+
+        nav {
+            background-color: #171F32;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            border-top: 2px solid #E50936;
+        }
+
+        nav ul {
+            list-style-type: none;
+            display: flex;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav li {
+            flex: 1;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #F1F3F8;
+            font-weight: bold;
+            font-size: 14px;
+            display: block;
+            padding: 10px 0;
+        }
+
+        nav a:hover {
+            color: #FFB800;
+        }
+
+        /* عنوان اصلی */
+
+        .title-section {
+            text-align: center;
+            padding: 35px 15px 20px;
+        }
+
+        .title-section h2 {
+            color: #FFB800;
+            font-size: 27px;
+        }
+
+        .title-section p {
+            color: #C1C8D8;
+            line-height: 2;
+        }
+
+        /* کانتینر اشتراک ها */
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            padding: 25px;
+        }
+
+        /* کارت اشتراک */
+
+        .plan-card {
+            background-color: #171F32;
+            width: 250px;
+            min-height: 390px;
+            padding: 25px 20px;
+            border-radius: 18px;
+            border: 1px solid #343E52;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
+
+        .plan-card:hover {
+            transform: translateY(-8px);
+            border-color: #E50936;
+            box-shadow: 0 10px 25px rgba(229,9,54,0.2);
+        }
+
+        /* عنوان اشتراک */
+
+        .plan-card h3 {
+            color: #FFFFFF;
+            font-size: 21px;
+        }
+
+        /* قیمت */
+
+        .price {
+            color: #FFB800;
+            font-size: 30px;
+            font-weight: bold;
+            margin: 15px 0 5px;
+        }
+
+        .price-text {
+            color: #C1C8D8;
+            font-size: 13px;
+        }
+
+        /* خط جداکننده */
+
+        .line {
+            width: 80%;
+            height: 1px;
+            background-color: #343E52;
+            margin: 20px auto;
+        }
+
+        /* امکانات */
+
+        .features {
+            color: #C1C8D8;
+            font-size: 14px;
+            line-height: 2.5;
+            text-align: right;
+        }
+
+        /* دکمه خرید */
+
+        .btn {
+            background-color: #E50936;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 25px;
+            display: block;
+            font-weight: bold;
+            margin-top: auto;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #FFB800;
+            color: #090D18;
+        }
+
+        /* اشتراک ویژه */
+
+        .special {
+            border: 2px solid #FFB800;
+            position: relative;
+        }
+
+        .special:hover {
+            border-color: #FFB800;
+            box-shadow: 0 10px 30px rgba(255,184,0,0.2);
+        }
+
+        .special-label {
+            background-color: #FFB800;
+            color: #090D18;
+            padding: 7px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        /* توضیحات پایین */
+
+        .description {
+            text-align: center;
+            color: #C1C8D8;
+            padding: 20px;
+            line-height: 2;
+        }
+
+        /* فوتر */
+
+        footer {
+            background-color: #171F32;
+            color: #C1C8D8;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            border-top: 1px solid #343E52;
+        }
+
+        /* موبایل */
+
+        @media (max-width: 600px) {
+
+            .plan-card {
+                width: 100%;
+                max-width: 350px;
+            }
+
+            nav a {
+                font-size: 11px;
+            }
+
+            .title-section h2 {
+                font-size: 22px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- هدر -->
+
+    <header>
+
+        <h1>ایلیامویکس🎬</h1>
+
+    </header>
+
+
+    <!-- منو -->
+
+    <nav>
+
+        <ul>
+
+            <li><a href="index.html">خانه</a></li>
+
+            <li><a href="serial.html">سریال‌ها</a></li>
+
+            <li><a href="movies.html">فیلم‌ها</a></li>
+
+            <li><a href="subscription.html">اشتراک</a></li>
+
+            <li><a href="about.html">درباره ما</a></li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- عنوان صفحه -->
+
+    <div class="title-section">
+
+        <h2>اشتراک ویژه ایلیامویکس</h2>
+
+        <p>
+            با خرید اشتراک، تجربه متفاوتی از دنیای فیلم و سریال داشته باش!
+        </p>
+
+    </div>
+
+
+    <!-- کارت های اشتراک -->
+
+    <div class="container">
+
+
+        <!-- اشتراک یک ماهه -->
+
+        <div class="plan-card">
+
+            <h3>اشتراک یک ماهه</h3>
+
+            <div class="price">۹۰</div>
+
+            <div class="price-text">هزار تومان</div>
+
+            <div class="line"></div>
+
+            <div class="features">
+
+                <p>✓ دسترسی به فیلم‌ها</p>
+
+                <p>✓ دسترسی به سریال‌ها</p>
+
+                <p>✓ اعتبار ۳۰ روزه</p>
+
+            </div>
+
+            <a href="#" class="btn">خرید اشتراک</a>
+
+        </div>
+
+
+        <!-- اشتراک سه ماهه -->
+
+        <div class="plan-card">
+
+            <h3>اشتراک سه ماهه</h3>
+
+            <div class="price">۳۷۰</div>
+
+            <div class="price-text">هزار تومان</div>
+
+            <div class="line"></div>
+
+            <div class="features">
+
+                <p>✓ دسترسی به فیلم‌ها</p>
+
+                <p>✓ دسترسی به سریال‌ها</p>
+
+                <p>✓ اعتبار ۹۰ روزه</p>
+
+            </div>
+
+            <a href="#" class="btn">خرید اشتراک</a>
+
+        </div>
+
+
+        <!-- اشتراک شش ماهه -->
+
+        <div class="plan-card">
+
+            <h3>اشتراک شش ماهه</h3>
+
+            <div class="price">۵۸۵</div>
+
+            <div class="price-text">هزار تومان</div>
+
+            <div class="line"></div>
+
+            <div class="features">
+
+                <p>✓ دسترسی به فیلم‌ها</p>
+
+                <p>✓ دسترسی به سریال‌ها</p>
+
+                <p>✓ اعتبار ۱۸۰ روزه</p>
+
+            </div>
+
+            <a href="#" class="btn">خرید اشتراک</a>
+
+        </div>
+
+
+        <!-- اشتراک یک ساله -->
+
+        <div class="plan-card special">
+
+            <div class="special-label">
+
+                پیشنهاد ویژه
+
+            </div>
+
+            <h3>اشتراک یک ساله</h3>
+
+            <div class="price">۸۹۰</div>
+
+            <div class="price-text">هزار تومان</div>
+
+            <div class="line"></div>
+
+            <div class="features">
+
+                <p>✓ دسترسی به فیلم‌ها</p>
+
+                <p>✓ دسترسی به سریال‌ها</p>
+
+                <p>✓ اعتبار ۳۶۵ روزه</p>
+
+            </div>
+
+            <a href="#" class="btn">خرید اشتراک</a>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- توضیحات -->
+
+    <div class="description">
+
+        <h3>چرا ایلیامویکس؟</h3>
+
+        <p>
+            با انتخاب اشتراک مورد نظر خود، وارد دنیای جذاب فیلم و سریال شو.
+            ایلیامویکس همراه شما برای تجربه لحظات سینمایی!
+        </p>
+
+    </div>
+
+
+    <!-- فوتر -->
+
+    <footer>
+
+        <p>تمامی حقوق برای سایت ایلیامویکس محفوظ است © ۲۰۲۶</p>
+
+    </footer>
+
+
+</body>
+
+</html>

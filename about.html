@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>درباره ما | ایلیامویکس</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Tahoma, sans-serif;
+            background-color: #090D18;
+            color: #F1F3F8;
+            padding-bottom: 90px;
+        }
+
+        /* هدر */
+        header {
+            background-color: #171F32;
+            padding: 25px;
+            text-align: center;
+            border-bottom: 2px solid #343E52;
+        }
+
+        header h1 {
+            color: #E50936;
+            margin: 0;
+            font-size: 30px;
+        }
+
+        /* بخش اصلی */
+        .about-container {
+            width: 85%;
+            max-width: 1000px;
+            margin: 50px auto;
+        }
+
+        .about-box {
+            background-color: #171F32;
+            border: 1px solid #343E52;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 25px;
+            line-height: 2.2;
+        }
+
+        .about-box h2 {
+            color: #FFB800;
+            margin-top: 0;
+            font-size: 24px;
+        }
+
+        .about-box p {
+            color: #C1C8D8;
+            font-size: 16px;
+        }
+
+        .highlight {
+            color: #E50936;
+            font-weight: bold;
+        }
+
+        /* ویژگی ها */
+        .features {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .feature-card {
+            background-color: #171F32;
+            border: 1px solid #343E52;
+            border-radius: 12px;
+            padding: 25px;
+            width: 220px;
+            text-align: center;
+        }
+
+        .feature-card h3 {
+            color: #FFB800;
+        }
+
+        .feature-card p {
+            color: #C1C8D8;
+            line-height: 1.8;
+        }
+
+        /* منوی پایین */
+        nav {
+            position: fixed;
+            bottom: 0;
+            right: 0;
+            width: 100%;
+            background-color: #171F32;
+            display: flex;
+            justify-content: space-around;
+            padding: 18px 5px;
+            border-top: 2px solid #343E52;
+            margin-top: 0%;
+        
+        }
+
+        nav a {
+            color: #F1F3F8;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #E50936;
+        }
+
+        /* فوتر */
+        footer {
+            background-color: #171F32;
+            color: #C1C8D8;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 1px solid #343E52;
+            margin-bottom: 0%;
+        }
+
+        /* نمایش در موبایل */
+        @media (max-width: 600px) {
+            .about-container {
+                width: 92%;
+            }
+
+            .about-box {
+                padding: 20px;
+            }
+
+            .about-box h2 {
+                font-size: 20px;
+            }
+
+            .about-box p {
+                font-size: 14px;
+            }
+
+            nav a {
+                font-size: 11px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ایلیامویکس 🎬</h1>
+    </header>
+
+    <div class="about-container">
+
+        <div class="about-box">
+            <h2>درباره ایلیامویکس</h2>
+
+            <p>
+                به <span class="highlight">ایلیامویکس</span> خوش آمدید!
+                اینجا جایی برای علاقه‌مندان به دنیای فیلم و سریال است.
+                هدف ما ایجاد فضایی جذاب برای معرفی و آشنایی با فیلم‌ها و
+                سریال‌های مختلف است تا بتوانید آثار مورد علاقه خود را راحت‌تر پیدا کنید.
+            </p>
+        </div>
+
+        <div class="about-box">
+            <h2>هدف ما چیست؟</h2>
+
+            <p>
+                هدف ایلیامویکس این است که تجربه‌ای ساده و لذت‌بخش از
+                دنیای سینما برای کاربران فراهم کند.
+                ما تلاش می‌کنیم مجموعه‌ای متنوع از فیلم‌ها و سریال‌ها را
+                در محیطی زیبا و منظم به شما معرفی کنیم.
+            </p>
+        </div>
+
+        <div class="about-box">
+            <h2>چرا ایلیامویکس؟</h2>
+
+            <div class="features">
+
+                <div class="feature-card">
+                    <h3>🎬 تنوع محتوا</h3>
+                    <p>آشنایی با فیلم‌ها و سریال‌های متنوع</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>⭐ محیط جذاب</h3>
+                    <p>طراحی ساده، زیبا و مناسب علاقه‌مندان سینما</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>🍿 تجربه بهتر</h3>
+                    <p>دسترسی آسان‌تر به اطلاعات آثار سینمایی</p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="about-box">
+            <h2>با ما همراه باشید</h2>
+
+            <p>
+                از اینکه ایلیامویکس را برای گشت‌وگذار در دنیای فیلم و سریال
+                انتخاب کرده‌اید، سپاسگزاریم.
+                امیدواریم لحظات خوبی را در کنار ما تجربه کنید.
+            </p>
+        </div>
+
+    </div>
+
+    <footer>
+        تمامی حقوق برای سایت ایلیامویکس محفوظ است © ۲۰۲۶
+    </footer>
+
+    <nav>
+        <a href="index.html">خانه</a>
+        <a href="serial.html">سریال‌ها</a>
+        <a href="movies.html">فیلم‌ها</a>
+        <a href="subscription.html">اشتراک</a>
+        <a href="about.html">درباره ما</a>
+    </nav>
+
+</body>
+</html>

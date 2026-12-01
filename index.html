@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ایلیامویکس | سایت سینمایی من</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 0 0 75px;
+            font-family: Tahoma, sans-serif;
+            background-color: #090D18;
+            color: #F1F3F8;
+        }
+
+       
+        header {
+            background-color: #171F32;
+            color: #FFFFFF;
+            padding: 25px;
+            text-align: center;
+            border-bottom: 2px solid #E50936;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 30px;
+            letter-spacing: 1px;
+        }
+
+        /* منو */
+        nav {
+            background-color: #171F32;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            border-top: 2px solid #E50936;
+            box-shadow: 0 -4px 15px rgba(0,0,0,0.4);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav li {
+            flex: 1;
+            text-align: center;
+            border-radius: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #F1F3F8;
+            font-weight: bold;
+            font-size: 14px;
+            display: block;
+            padding: 12px 3px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #FFB800;
+        }
+
+        /* عنوان بخش ها */
+        h3 {
+            margin-right: 20px;
+            color: #FFB800;
+        }
+
+        /* کانتینر کارت ها */
+        .container,
+        .container2 {
+            padding: 20px;
+            display: flex;
+            flex-wrap: nowrap;
+            gap: 20px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            padding-bottom: 25px;
+        }
+
+        /* کارت فیلم و سریال */
+        .movie-card {
+            background-color: #171F32;
+            min-width: 300px;
+            width: 300px;
+            flex-shrink: 0;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid #343E52;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+            min-height: 750px;
+            display: flex;
+            flex-direction: column;
+            transition: 0.3s;
+        }
+
+        .movie-card:hover {
+            transform: translateY(-7px);
+            border-color: #E50936;
+            box-shadow: 0 10px 25px rgba(229,9,54,0.2);
+        }
+
+        .img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        /* اطلاعات کارت */
+        .movie-info {
+            padding: 15px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .movie-info h3 {
+            color: #FFB800;
+            margin: 10px 0;
+        }
+
+        .movie-info p {
+            color: #C1C8D8;
+            font-size: 14px;
+            line-height: 2;
+            text-align: justify;
+        }
+
+        /* دکمه */
+        .btn {
+            background-color: #E50936;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            text-decoration: none;
+            display: block;
+            color: #FFFFFF;
+            margin-top: auto;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #FFB800;
+            color: #090D18;
+        }
+
+        /* فوتر */
+        footer {
+            background-color: #171F32;
+            color: #C1C8D8;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+            border-top: 1px solid #343E52;
+        }
+
+        /* اسکرول بار */
+        .container::-webkit-scrollbar,
+        .container2::-webkit-scrollbar {
+            height: 8px;
+        }
+
+        .container::-webkit-scrollbar-track,
+        .container2::-webkit-scrollbar-track {
+            background: #171F32;
+            border-radius: 10px;
+        }
+
+        .container::-webkit-scrollbar-thumb,
+        .container2::-webkit-scrollbar-thumb {
+            background: #E50936;
+            border-radius: 10px;
+        }
+
+        .container::-webkit-scrollbar-thumb:hover,
+        .container2::-webkit-scrollbar-thumb:hover {
+            background: #FFB800;
+        }
+
+        /* موبایل */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 24px;
+            }
+
+            .movie-card {
+                min-width: 260px;
+                width: 260px;
+            }
+
+            .movie-card img {
+                height: 300px;
+            }
+
+            nav a {
+                font-size: 11px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ایلیامویکس🎬</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html"> خانه</a></li>
+            <li><a href="seryals.html"> سریال‌ها</a></li>
+            <li><a href="films.html"> فیلم‌ها</a></li>
+            <li><a href="eshterak.html"> اشتراک</a></li>
+            <li><a href="about.html"> درباره ما</a></li>
+        </ul>
+    </nav>
+
+    <div>
+
+        <h3>سریال های پر بازدید</h3>
+
+        <div class="container">
+
+            <!-- کارت سریال ۱ -->
+            <div class="movie-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwXajDk_QjAzMfMcr5yMoNPY3u0JreuyuR51qTwi6Bqg&s=10" alt="پوستر سریال" class="img">
+
+                <div class="movie-info">
+                    <h3>بامداد خمار</h3>
+
+                    <p>عشق ممنوعه و طبقاتی میان دختری از خانوادهٔ مرفه و اشرافی «خان‌سالار» و جوانی فرودست و کارگر (شاگرد نجار) است؛ عشقی که در هر دو دورهٔ زمانی به شکل چرخه‌ای تکرار می‌شود و با مقاومت شدید خانواده، تعصبات طبقاتی و ساختار مردسالارانه مواجه می‌گردد. در خط داستانی گذشته، عمهٔ راوی خود زمانی عاشق جوانی از طبقهٔ پایین بوده و این تجربه با شکست و تلخی به پایان رسیده است.</p>
+
+                    <a href="moshahedehbamdad.html" class="btn">مشاهده آنلاین</a>
+                </div>
+            </div>
+
+            <!-- کارت سریال ۲ -->
+            <div class="movie-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS33LzWq2-UDzSxBY2JXsaLLqjxiD7C4T3FSHyMex3xCg&s=10" alt="پوستر سریال" class="img">
+
+                <div class="movie-info">
+                    <h3>once upon a time</h3>
+
+                    <p>داستان در شهر خیالی استوری‌بروک در ایالت مین رخ می‌دهد؛ جایی که شخصیت‌های افسانه‌ای مانند سفیدبرفی، پرنس چارمینگ، ملکه شرور و… با نفرینی قدرتمند به دنیای واقعی آورده شده‌اند و خاطراتشان پاک شده است.
+شخصیت اصلی، اما سوان، دختر سفیدبرفی و پرنس چارمینگ است که تنها فرد قادر به شکستن نفرین محسوب می‌شود. ورود او به استوری‌بروک آغازگر تلاش برای بازگرداندن خاطرات و مقابله با نیروهای جادویی است.</p>
+
+                    <a href="#" class="btn">مشاهده آنلاین</a>
+                </div>
+            </div>
+
+            <!-- کارت سریال ۳ -->
+            <div class="movie-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1ba51WVfqnM9B3FrS-wGoYP25mmV-1LYUdjnITbHrq7AlV6NbbAa60Mc&s=10" alt="پوستر سریال " class="img">
+
+                <div class="movie-info">
+                    <h3>شهر دور</h3>
+
+                    <p>شهر دور داستان آلیا آلبورا، زن جوانی است که پس از مرگ ناگهانی همسرش، بوران، به همراه جسد او و پسر پنج ساله‌اش از کانادا به زادگاه همسرش در ماردین سفر می‌کند. آلیا هدفش این است که بر اساس وصیت همسرش او را در سرزمین زادگاهی اش به خاک بسپارد، اما ورود او به آلبورا، جایی که خانواده ای قدرتمند و سنت گرا زندگی می‌کنند، آغاز یک نبرد سخت و بی پایان است…</p>
+
+                    <a href="#" class="btn">مشاهده آنلاین</a>
+                </div>
+            </div>
+
+            <!-- کارت سریال ۴ -->
+            <div class="movie-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgiiQHPax2oSmLaEtfpY4brp2VOBLMGZ7yG1vvLWSKSd3rPRKD2qQPT63v&s=10" alt="پوستر سریال" class="img">
+
+                <div class="movie-info">
+                    <h3>خاطرات یک خوناشام</h3>
+
+                    <p>استان دربارهٔ دختری به نام الینا گیلبرت است که پس از مرگ والدینش با ورود یک خون‌آشام به نام استفن سالواتوره به زندگی‌اش، وارد دنیایی پر از رازهای ماورایی می‌شود. برادر استفن، دیمن، نیز وارد ماجرا شده و تنش‌ها و اتفاقات پیچیده‌ای را رقم می‌زند. </p>
+
+                    <a href="#" class="btn">مشاهده آنلاین</a>
+                </div>
+            </div>
+
+            <!-- کارت سریال ۵ -->
+            <div class="movie-card">
+                <img src="https://static.cdn.asset.filimo.com/flmt/mov_190070_371404-b.jpg?width=800&quality=85&sharpen=80&secret=md0fGj3UmW9ABU_zkKZvJA" alt="" class="img">
+
+                <div class="movie-info">
+                    <h3>این دریا طغیان خواهد کرد</h3>
+
+                    <p>داستان دشمنی دیرینه دو خانواده قدرتمند به نام‌های کوچاری و فورتونا است.
+با ورود دختری جوان به نام النی میریانو از یونان، رازهای گذشته آشکار می‌شود و تعادل میان دو خانواده برهم می‌خورد. همچنین عشق قدیمی میان عادل کوچاری و اسمه فورتونا دوباره زنده می‌شود و ماجراهای احساسی و پرتنشی را رقم می‌زند</p>
+
+                    <a href="" class="btn">مشاهده آنلاین</a>
+                </div>
+            </div>
+
+        </div>
+
+        <h3>سینمایی های پر بازدید</h3>
+
+        <div class="container2">
+
+            <!-- کارت سینمایی ۱ -->
+            <div class="movie-card">
+                <img src="https://upload.wikimedia.org/wikipedia/fa/3/32/Harry_potter_and_the_deathly_hallows_part_i.jpg?utm_source=fa.wikipedia.org&utm_campaign=index&utm_content=original" alt="پوستر سینمایی" class="img">
+
+                <div class="movie-info">
+                    <h3>هری پاتر</h3>
+
+                    <p>داستان پیرامون کودک یتیم یازده ساله‌ای به نام هری پاتر است که یک جادوگر می‌باشد و در دنیای معمولی در کنار خاله، شوهرخاله و پسرخاله‌اش در کنار مشنگ‌ها (غیر جادوگران) زندگی می‌کند.توانایی او ذاتی است و کودکانی مانند او برای کسب آموزش لازم برای موفقیت در دنیای جادوگری به مدرسه هاگوارتز دعوت می‌شوند.
+                    </p>
+
+                    <a href="" class="btn">مشاهده آنلاین</a>
+                </div>
+            </div>
+
+            <!-- کارت سینمایی ۲ -->
+            <div class="movie-card">
+                <img src="https://images.khabaronline.ir//images/2014/5/14-5-6-23735interstellar-poster.jpg" alt="پوستر سینمایی" class="img">
+
+                <div class="movie-info">
+                    <h3>میان‌ستاره‌ای</h3>
+
+                    <p>در آینده‌ای نزدیک، زمین بر اثر آفت‌های گسترده و قحطی رو به نابودی است. گروهی از فضانوردان با استفاده از یک کرم‌چاله فضایی که به‌تازگی کشف شده، سفری میان‌ستاره‌ای را آغاز می‌کنند تا سیاره‌ای قابل سکونت برای نجات بشریت بیابند. این سفر با چالش‌های علمی، احساسی و زمانی همراه است.</p>
+
+                    <a href="" class="btn">مشاهده آنلاین</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>تمامی حقوق برای سایت ایلیامویکس محفوظ است © ۲۰۲۶</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سریال ها | ایلیامویکس</title>
+
+    <style>
+
+        /* تنظیمات عمومی */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            padding-bottom: 80px;
+            font-family: Tahoma, sans-serif;
+            background-color: #090D18;
+            color: #F1F3F8;
+        }
+
+        /* هدر */
+        header {
+            background-color: #171F32;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #E50936;
+        }
+
+        /* منو */
+        nav {
+            background-color: #171F32;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            border-top: 2px solid #E50936;
+        }
+
+        nav ul {
+            list-style-type: none;
+            display: flex;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav li {
+            flex: 1;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #F1F3F8;
+            font-weight: bold;
+            font-size: 14px;
+            display: block;
+            padding: 10px 0;
+        }
+
+        nav a:hover {
+            color: #FFB800;
+        }
+
+        /* عنوان صفحه */
+        h2 {
+            color: #FFB800;
+            margin: 25px 20px;
+            text-align: center;
+        }
+
+        /* بخش کارت ها */
+        .container {
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        /* کارت سریال */
+        .movie-card {
+            background-color: #171F32;
+            width: 300px;
+            min-height: 700px;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid #343E52;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+            display: flex;
+            flex-direction: column;
+            transition: 0.3s;
+        }
+
+        .movie-card:hover {
+            transform: translateY(-5px);
+            border-color: #E50936;
+        }
+
+        /* عکس سریال */
+        .movie-card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        /* اطلاعات سریال */
+        .movie-info {
+            padding: 15px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .movie-info h3 {
+            color: #FFB800;
+        }
+
+        .movie-info p {
+            color: #C1C8D8;
+            font-size: 14px;
+            line-height: 2;
+            text-align: justify;
+        }
+
+        /* دکمه */
+        .btn {
+            background-color: #E50936;
+            color: white;
+            padding: 12px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: auto;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #FFB800;
+            color: #090D18;
+        }
+
+        /* کارت های خالی */
+        .empty-card {
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border: 2px dashed #343E52;
+            min-height: 700px;
+        }
+
+        .empty-card h3 {
+            color: #FFB800;
+            font-size: 22px;
+        }
+
+        .empty-card p {
+            color: #C1C8D8;
+        }
+
+        /* فوتر */
+        footer {
+            background-color: #171F32;
+            color: #C1C8D8;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            border-top: 1px solid #343E52;
+        }
+
+        /* موبایل */
+        @media (max-width: 600px) {
+
+            .movie-card {
+                width: 100%;
+                max-width: 350px;
+            }
+
+            nav a {
+                font-size: 11px;
+            }
+
+            header h1 {
+                font-size: 24px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- هدر -->
+    <header>
+        <h1>ایلیامویکس🎬</h1>
+    </header>
+
+    <!-- منو -->
+    <nav>
+        <ul>
+            <li><a href="index.html">خانه</a></li>
+            <li><a href="serial.html">سریال‌ها</a></li>
+            <li><a href="films.html">فیلم‌ها</a></li>
+            <li><a href="eshterak.html">اشتراک</a></li>
+            <li><a href="about.html">درباره ما</a></li>
+        </ul>
+    </nav>
+
+    <h2>تمام سریال‌های ایلیامویکس 🎬</h2>
+
+    <div class="container">
+
+        <!-- سریال ۱ -->
+        <div class="movie-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwXajDk_QjAzMfMcr5yMoNPY3u0JreuyuR51qTwi6Bqg&s=10" alt="پوستر سریال">
+            <div class="movie-info">
+                <h3>بامداد خمار</h3>
+                <p>عشق ممنوعه و طبقاتی میان دختری از خانوادهٔ مرفه و اشرافی «خان‌سالار» و جوانی فرودست و کارگر (شاگرد نجار) است؛ عشقی که در هر دو دورهٔ زمانی به شکل چرخه‌ای تکرار می‌شود و با مقاومت شدید خانواده، تعصبات طبقاتی و ساختار مردسالارانه مواجه می‌گردد. در خط داستانی گذشته، عمهٔ راوی خود زمانی عاشق جوانی از طبقهٔ پایین بوده و این تجربه با شکست و تلخی به پایان رسیده است.</p>
+                <a href="moshahedehbamdad.html" class="btn">مشاهده آنلاین</a>
+            </div>
+        </div>
+
+        <!-- سریال ۲ -->
+        <div class="movie-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS33LzWq2-UDzSxBY2JXsaLLqjxiD7C4T3FSHyMex3xCg&s=10" alt="پوستر سریال">
+            <div class="movie-info">
+                <h3>once upon a time</h3>
+                <p>داستان در شهر خیالی استوری‌بروک در ایالت مین رخ می‌دهد؛ جایی که شخصیت‌های افسانه‌ای مانند سفیدبرفی، پرنس چارمینگ، ملکه شرور و… با نفرینی قدرتمند به دنیای واقعی آورده شده‌اند و خاطراتشان پاک شده است.
+شخصیت اصلی، اما سوان، دختر سفیدبرفی و پرنس چارمینگ است که تنها فرد قادر به شکستن نفرین محسوب می‌شود. ورود او به استوری‌بروک آغازگر تلاش برای بازگرداندن خاطرات و مقابله با نیروهای جادویی است.</p>
+                <a href="#" class="btn">مشاهده آنلاین</a>
+            </div>
+        </div>
+
+        <!-- سریال ۳ -->
+        <div class="movie-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1ba51WVfqnM9B3FrS-wGoYP25mmV-1LYUdjnITbHrq7AlV6NbbAa60Mc&s=10" alt="پوستر سریال">
+            <div class="movie-info">
+                <h3>شهر دور</h3>
+                <p>شهر دور داستان آلیا آلبورا، زن جوانی است که پس از مرگ ناگهانی همسرش، بوران، به همراه جسد او و پسر پنج ساله‌اش از کانادا به زادگاه همسرش در ماردین سفر می‌کند. آلیا هدفش این است که بر اساس وصیت همسرش او را در سرزمین زادگاهی اش به خاک بسپارد، اما ورود او به آلبورا، جایی که خانواده ای قدرتمند و سنت گرا زندگی می‌کنند، آغاز یک نبرد سخت و بی پایان است…</p>
+                <a href="#" class="btn">مشاهده آنلاین</a>
+            </div>
+        </div>
+
+        <!-- سریال ۴ -->
+        <div class="movie-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgiiQHPax2oSmLaEtfpY4brp2VOBLMGZ7yG1vvLWSKSd3rPRKD2qQPT63v&s=10" alt="پوستر سریال">
+            <div class="movie-info">
+                <h3>خاطرات یک خوناشام</h3>
+                <p>استان دربارهٔ دختری به نام الینا گیلبرت است که پس از مرگ والدینش با ورود یک خون‌آشام به نام استفن سالواتوره به زندگی‌اش، وارد دنیایی پر از رازهای ماورایی می‌شود. برادر استفن، دیمن، نیز وارد ماجرا شده و تنش‌ها و اتفاقات پیچیده‌ای را رقم می‌زند.</p>
+                <a href="#" class="btn">مشاهده آنلاین</a>
+            </div>
+        </div>
+
+        <!-- سریال ۵ -->
+        <div class="movie-card">
+            <img src="https://static.cdn.asset.filimo.com/flmt/mov_190070_371404-b.jpg?width=800&quality=85&sharpen=80&secret=md0fGj3UmW9ABU_zkKZvJA" alt="">
+            <div class="movie-info">
+                <h3>این دریا طغیان خواهد کرد</h3>
+                <p>داستان دشمنی دیرینه دو خانواده قدرتمند به نام‌های کوچاری و فورتونا است.
+با ورود دختری جوان به نام النی میریانو از یونان، رازهای گذشته آشکار می‌شود و تعادل میان دو خانواده برهم می‌خورد. همچنین عشق قدیمی میان عادل کوچاری و اسمه فورتونا دوباره زنده می‌شود و ماجراهای احساسی و پرتنشی را رقم می‌زند</p>
+                <a href="#" class="btn">مشاهده آنلاین</a>
+            </div>
+        </div>
+
+        
+    </div>
+
+    <!-- فوتر -->
+    <footer>
+        <p>تمامی حقوق برای سایت ایلیامویکس محفوظ است © ۲۰۲۶</p>
+    </footer>
+
+</body>
+</html>
